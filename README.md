@@ -35,7 +35,7 @@ Tested on Canon CR3 (R6, R6 II) and DJI DNG and JPEG. Nikon, Sony, Fujifilm, Pan
    - in Terminal, run `xattr -dr com.apple.quarantine /Applications/PhotoSift.app`, then open PhotoSift.
 3. Read and accept the experimental-software notice PhotoSift shows the first time.
 
-**PhotoSift-Guide.pdf** (attached to each release, and in the DMG as Install Guide.pdf) walks through these steps and the basics of culling.
+**Install Guide.pdf** (attached to each release and inside the DMG) walks through these steps and the basics of culling.
 
 ## Legal notice
 
