@@ -3,7 +3,7 @@
 <h1 align="center">PhotoSift</h1>
 
 <p align="center">Fast RAW culling for macOS. Rate, label and reject from the keyboard; Lightroom reads the result.<br>
-macOS 14 Sonoma or later · Apple silicon · works offline</p>
+macOS 14 Sonoma or later · Apple silicon · works offline · updates itself</p>
 
 <p align="center"><a href="../../releases/latest"><b>Download the latest version</b></a></p>
 
@@ -21,15 +21,18 @@ the preview each camera stores inside its RAW files, so stepping from photo to p
 - **Compare and survey** up to 16 photos side by side; pin a reference photo and lock zoom across panes.
 - **Tag** a quick "maybe" with T, then show tagged or untagged photos with one key. Clipping overlay, slideshow, and a list view with one row per photo.
 - **Optional hints**, off by default: a quality score with smart buckets, identical and similar photos (⇧D jumps to the next group), and a people filter that groups photos by face.
-- **Develop settings for Lightroom.** Exposure, tone, white balance, colour, detail and black & white, presets, copy and paste, and spot healing, with an approximate preview. Written to the sidecar for Lightroom to apply on import.
+- **Develop settings for Lightroom.** Exposure, tone, white balance, colour, detail and black & white, presets, copy and paste, and spot healing, with an approximate preview. Written to the sidecar for Lightroom to apply on import. Not yet tested with a Lightroom import: try them on a copy of a folder first.
+- **Crop, straighten and export.** Crop tool (K), straighten from lines, the horizon or people (⇧K), Upright and Transform, written to the sidecar for Lightroom; export to JPEG, TIFF or PNG (⇧⌘E) as new files, never over an original.
 - **Keywords and batch rename** (⌘K, ⌃⌘R), with undo.
+- **Move or copy to a folder.** Right-click the selected photos › Move to / Copy to, or drag them onto a folder in Finder and choose Move or Copy. Each photo always takes its `.xmp` sidecar and its RAW+JPEG partner along.
 - **Second display.** ⌃⌘F shows the loupe full screen on another monitor while the grid stays on the first.
 - **Keyboard profiles**, including a left-hand layout; every key can be changed.
 - **All metadata** of a photo with ⌘I, searchable.
 - **Cards.** Cull straight from a card, or ingest with verified copies and skip the photos you rejected.
 - **Camera time sync** for shoots with several bodies.
-- **Lightroom Classic** reads ratings, labels, rejects, keywords and develop settings from the `.xmp` sidecar files PhotoSift writes. Your image files are never changed.
-- **Works offline.** No account, no upload, no analytics, no update checks. Face analysis runs on your Mac with Apple's Vision framework.
+- **Updates from the app.** When PhotoSift opens it checks this page for a newer version (Settings › Updates turns that off) and offers to update, stay on your version or ignore it. An update is installed only if its signature matches the key built into the app.
+- **Lightroom Classic** reads ratings, labels, rejects, keywords and develop settings from the `.xmp` sidecar files PhotoSift writes next to RAW files (for DNG and JPEG, Lightroom reads metadata from inside the file instead). PhotoSift never writes into your image files; it renames files only when you batch rename, and copies or moves them only when you ingest a card, export picks or use Move to / Copy to.
+- **Works offline.** No account, no upload, no analytics; the only network request is the optional update check. Face analysis runs on your Mac with Apple's Vision framework, and its results stay in PhotoSift's cache on your Mac.
 
 Tested on Canon CR3 (R6, R6 II) and DJI DNG and JPEG. Nikon, Sony, Fujifilm, Panasonic and Olympus RAW files are supported but have not yet been tested with real files.
 
@@ -49,9 +52,11 @@ Tested on Canon CR3 (R6, R6 II) and DJI DNG and JPEG. Nikon, Sony, Fujifilm, Pan
 
 PhotoSift is experimental software, provided free of charge **"as is"**, without warranty of any kind, express or
 implied. To the fullest extent permitted by applicable law, its authors accept **no liability for any damage or loss**
-arising from its use, including loss or corruption of photos or other data, damage to storage devices, and damage to
-the operating system or other software, including other image software. You use it at your own risk and are
-responsible for keeping verified backups. The full notice and licence come with the app (Help → Legal Notice) and as
+arising from its use, including loss, corruption or renaming of photos or other data, damage to storage devices,
+damage to the operating system or other software, including other image software, and the result of develop settings
+as applied by Lightroom. Face, focus and Smart Select hints are suggestions, never decisions. You use it at your own
+risk and are responsible for keeping verified backups and for having the right to process photos of people under the
+laws that apply to you. The full notice and licence come with the app (Help → Legal Notice) and as
 **Legal Notice.pdf** in the DMG.
 
 ## About this repository
