@@ -40,7 +40,7 @@ Tested on Canon CR3 (R6, R6 II) and DJI DNG and JPEG. Nikon, Sony, Fujifilm, Pan
 
 <img src="images/install-window.png" width="560" alt="The PhotoSift install window: drag PhotoSift to Applications">
 
-1. Download **PhotoSift-0.5.1.dmg** from [Releases](../../releases/latest), open it, and drag PhotoSift to **Applications**.
+1. Download **PhotoSift-0.5.2.dmg** from [Releases](../../releases/latest), open it, and drag PhotoSift to **Applications**.
 2. PhotoSift is not signed or notarised by Apple, so macOS blocks the first start. Allow it once:
    - Open PhotoSift and click **Done**. Then go to **System Settings → Privacy & Security**, scroll to **Security**, and click **Open Anyway**; or
    - in Terminal, run `xattr -dr com.apple.quarantine /Applications/PhotoSift.app`, then open PhotoSift.
