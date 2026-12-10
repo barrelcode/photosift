@@ -16,7 +16,10 @@ the preview each camera stores inside its RAW files, so stepping from photo to p
 - **Bursts.** Frames shot within a moment are grouped; collapse them to one tile, step through the frames, reject the rest in one key.
 - **Faces and focus.** Close-ups of every face, a hint when eyes may be closed, and the sharpest frame of each burst marked. Hints only: PhotoSift never rates or rejects anything on its own.
 - **Zoom to face.** Z goes straight to 100 % on the main face.
-- **Compare** up to four photos side by side.
+- **Compare and survey** up to 16 photos side by side; pin a reference photo and lock zoom across panes.
+- **Tag** a quick "maybe" with T, then show tagged or untagged photos with one key. Clipping overlay, slideshow, and a list view with one row per photo.
+- **Optional hints**, off by default: a quality score with smart buckets, possible duplicates, and a people filter that groups photos by face.
+- **Keyboard profiles**, including a left-hand layout; every key can be changed.
 - **All metadata** of a photo with ⌘I, searchable.
 - **Cards.** Cull straight from a card, or ingest with verified copies and skip the photos you rejected.
 - **Camera time sync** for shoots with several bodies.
@@ -29,7 +32,7 @@ Tested on Canon CR3 (R6, R6 II) and DJI DNG and JPEG. Nikon, Sony, Fujifilm, Pan
 
 <img src="images/install-window.png" width="560" alt="The PhotoSift install window: drag PhotoSift to Applications">
 
-1. Download **PhotoSift-0.3.0.dmg** from [Releases](../../releases/latest), open it, and drag PhotoSift to **Applications**.
+1. Download **PhotoSift-0.4.0.dmg** from [Releases](../../releases/latest), open it, and drag PhotoSift to **Applications**.
 2. PhotoSift is not signed or notarised by Apple, so macOS blocks the first start. Allow it once:
    - Open PhotoSift and click **Done**. Then go to **System Settings → Privacy & Security**, scroll to **Security**, and click **Open Anyway**; or
    - in Terminal, run `xattr -dr com.apple.quarantine /Applications/PhotoSift.app`, then open PhotoSift.
