@@ -23,6 +23,8 @@ the preview each camera stores inside its RAW files, so stepping from photo to p
 - **Optional hints**, off by default: a quality score with smart buckets, identical and similar photos (⇧D jumps to the next group), and a people filter that groups photos by face.
 - **Develop settings for Lightroom.** Exposure, tone, white balance, colour, detail and black & white, presets, copy and paste, and spot healing, with an approximate preview. Written to the sidecar for Lightroom to apply on import. Not yet tested with a Lightroom import: try them on a copy of a folder first.
 - **Crop, straighten and export.** Crop tool (K), straighten from lines, the horizon or people (⇧K), Upright and Transform, written to the sidecar for Lightroom; export to JPEG, TIFF or PNG (⇧⌘E) as new files, never over an original.
+- **Tethered shooting for Canon.** File › Start Tethered Session…: the camera connects by itself, reconnects at once after the camera or the Mac sleeps or the cable is pulled, and photos taken meanwhile are fetched; none is lost or fetched twice. Each new photo gets a develop preset or the last photo's settings, a name pattern and creator, copyright and keywords. Remote shutter, exposure settings, live view and focus. Tested with a simulated camera so far; Wi-Fi and Ethernet are not supported yet.
+- **Presets both ways with Lightroom.** Lightroom's own presets show up in PhotoSift, and presets you save can go straight into Lightroom. **Color Grading** wheels and **Reference Look** (match photos to any picture) in the Adjust panel. Not yet checked in Lightroom itself: try them on a copy of a folder first.
 - **Keywords and batch rename** (⌘K, ⌃⌘R), with undo.
 - **Move or copy to a folder.** Right-click the selected photos › Move to / Copy to, or drag them onto a folder in Finder and choose Move or Copy. Each photo always takes its `.xmp` sidecar and its RAW+JPEG partner along.
 - **Second display.** ⌃⌘F shows the loupe full screen on another monitor while the grid stays on the first.
@@ -31,7 +33,7 @@ the preview each camera stores inside its RAW files, so stepping from photo to p
 - **Cards.** Cull straight from a card, or ingest with verified copies and skip the photos you rejected.
 - **Camera time sync** for shoots with several bodies.
 - **Updates from the app.** When PhotoSift opens it checks this page for a newer version (Settings › Updates turns that off) and offers to update, stay on your version or ignore it. An update is installed only if its signature matches the key built into the app.
-- **Lightroom Classic** reads ratings, labels, rejects, keywords and develop settings from the `.xmp` sidecar files PhotoSift writes next to RAW files (for DNG and JPEG, Lightroom reads metadata from inside the file instead). PhotoSift never writes into your image files; it renames files only when you batch rename, and copies or moves them only when you ingest a card, export picks or use Move to / Copy to.
+- **Lightroom Classic** reads ratings, labels, rejects, keywords and develop settings from the `.xmp` sidecar files PhotoSift writes next to RAW files (for DNG and JPEG, Lightroom reads metadata from inside the file instead). PhotoSift never writes into your image files; it renames files only when you batch rename, and copies or moves them only when you ingest a card, export picks or use Move to / Copy to, and adds new files only when you shoot tethered or export.
 - **Works offline.** No account, no upload, no analytics; the only network request is the optional update check. Face analysis runs on your Mac with Apple's Vision framework, and its results stay in PhotoSift's cache on your Mac.
 
 Tested on Canon CR3 (R6, R6 II) and DJI DNG and JPEG. Nikon, Sony, Fujifilm, Panasonic and Olympus RAW files are supported but have not yet been tested with real files.
@@ -40,7 +42,7 @@ Tested on Canon CR3 (R6, R6 II) and DJI DNG and JPEG. Nikon, Sony, Fujifilm, Pan
 
 <img src="images/install-window.png" width="560" alt="The PhotoSift install window: drag PhotoSift to Applications">
 
-1. Download **PhotoSift-0.5.5.dmg** from [Releases](../../releases/latest), open it, and drag PhotoSift to **Applications**.
+1. Download **PhotoSift-0.6.0.dmg** from [Releases](../../releases/latest), open it, and drag PhotoSift to **Applications**.
 2. PhotoSift is not signed or notarised by Apple, so macOS blocks the first start. Allow it once:
    - Open PhotoSift and click **Done**. Then go to **System Settings → Privacy & Security**, scroll to **Security**, and click **Open Anyway**; or
    - in Terminal, run `xattr -dr com.apple.quarantine /Applications/PhotoSift.app`, then open PhotoSift.
